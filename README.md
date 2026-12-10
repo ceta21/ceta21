@@ -71,17 +71,7 @@ Web corporativa de GALEON, consultora de inteligencia artificial.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🏙️ Atraco 3D
-Juego 3D de atracos y extracción para el navegador.
-
-`JavaScript` `Three.js`
-
-[Código](https://github.com/ceta21/atraco-3d)
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🏋️ ForgeFit
 App de gimnasio instalable (PWA) con rutinas, entreno en tiempo real, progreso y coach con IA.
