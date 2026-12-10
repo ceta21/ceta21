@@ -37,6 +37,18 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🎓 PractiFP
+Plataforma web que conecta a estudiantes de Formación Profesional (DAM, DAW, ASIR y otros ciclos) con empresas que ofrecen prácticas.
+
+`React` `Vite` `Node.js` `Express` `MariaDB`
+
+[🌐 Ver web](https://practifp.vercel.app) · [Código](https://github.com/PractiFP/PractiFP-web)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌀 Endless Rift
